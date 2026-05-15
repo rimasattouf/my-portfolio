@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rima Alhaj Sattouf | Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #020617, #0f172a);
+            color: #e5e7eb;
+            scroll-behavior: smooth;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(2, 6, 23, 0.9);
+            backdrop-filter: blur(8px);
+            padding: 15px 0;
+            text-align: center;
+            z-index: 1000;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+        }
+
+        nav a {
+            color: #7dd3fc;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #facc15;
+        }
+
+        /* Sections */
+        section {
+            padding: 120px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h1, h2 {
+            color: #facc15;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding-top: 170px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 22px;
+            color: #cbd5f5;
+        }
+
+        .hero .bio {
+            font-size: 16px;
+            color: #94a3b8;
+            max-width: 700px;
+            margin: 20px auto 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Skills */
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .box {
+            background-color: #020617;
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid #1e293b;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+        }
+
+        /* Projects */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .project {
+            background-color: #020617;
+            padding: 25px;
+            border-radius: 18px;
+            border: 1px solid #1e293b;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.5);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 25px 45px rgba(0,0,0,0.7);
+        }
+
+        .project a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        .project a:hover {
+            color: #facc15;
+        }
+
+        /* Contact */
+        #contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        #contact a:hover {
+            color: #facc15;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 35px;
+            background-color: #020617;
+            color: #94a3b8;
+            margin-top: 50px;
+            border-top: 1px solid #1e293b;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about" class="hero">
+        <h1>Rima Alhaj Sattouf</h1>
+        <p>Flutter Developer & Software Engineer</p>
+        <p class="bio">Software Engineer specialized in building mobile applications with Flutter. I focus on writing clean, maintainable code using Clean Architecture and MVVM. My goal is to deliver high-performance apps with a smooth user experience and solid API integration.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="skills">
+            <div class="box">
+                <h3>Technical Skills</h3>
+                <ul>
+                    <li>Flutter, Dart, GetX (MVC)</li>
+                    <li>REST APIs, JSON</li>
+                    <li>Git & GitHub</li>
+                    <li>Responsive Design & UI/UX</li>
+                </ul>
+            </div>
+
+            <div class="box">
+                <h3>Soft Skills</h3>
+                <ul>
+                    <li>Self-learning & Adaptability</li>
+                    <li>Team Collaboration</li>
+                    <li>Time Management</li>
+                    <li>Problem Solving</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="projects">
+            <div class="project">
+                <h3>Dentila – Dental Clinic App</h3>
+                <p>System for managing dental charts, treatments, and clinical workflow.</p>
+                <a href="https://github.com/rimasattouf/DentilaClinicSystem" target="_blank">
+                    View on GitHub →
+                </a>
+            </div>
+            
+            <div class="project">
+                <h3>Government complaints System</h3>
+                <p>Complaint tracking system with OTP login, real-time updates, and audit trail.</p>
+                <a href="https://github.com/rimasattouf/GovernmentComplaints" target="_blank">
+                    View on GitHub →
+                </a>
+            </div>
+
+            <div class="project">
+                <h3>Travel Management System</h3>
+                <p>An integrated tour management system featuring trip searching, booking, tracking, and a web dashboard for administration.</p>
+                <a href="https://github.com/rimasattouf/Travel_Managment_System" target="_blank">
+                    View on GitHub →
+                </a>
+            </div>
+
+            <div class="project">
+                <h3>Spot Difference Game</h3>
+                <p>An engaging puzzle game built to identify subtle visual differences between two identical-looking images.</p>
+                <a href="https://github.com/rimasattouf/SpotDifferanceGame" target="_blank">
+                    View on GitHub →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: rimasattouf063@gmail.com</p>
+        <p>
+            GitHub:
+            <a href="https://github.com/rimasattouf" target="_blank">
+                github.com/rimasattouf
+            </a>
+        </p>
+    </section>
+
+    <footer>
+        © 2025 Rima Alhaj Sattouf
+    </footer>
+
+</body>
+</html>
